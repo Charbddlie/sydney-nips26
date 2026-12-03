@@ -1,0 +1,4 @@
+.agents/
+*.zip
+_site/
+.DS_Store
