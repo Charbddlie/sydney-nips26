@@ -1,17 +1,10 @@
 # 悉尼行程地图
 
-网页通过 GitHub Pages 发布，`main` 分支上的网页修改会自动部署。
-
-## 首次发布
-
-1. 将项目推送到 GitHub 仓库的 `main` 分支。
-2. 在仓库 Settings → Pages → Build and deployment 中，将 Source 设为 GitHub Actions。
-3. 在 Actions → Deploy GitHub Pages 中点击 Run workflow，选择 `main`。
-4. 部署成功后，在 Settings → Pages 查看网站地址。
+[打开网页](https://charbddlie.github.io/sydney-nips26/) · [编辑行程](https://github.com/Charbddlie/sydney-nips26/edit/main/index.html) · [查看部署](https://github.com/Charbddlie/sydney-nips26/actions/workflows/pages.yml)
 
 ## 在 GitHub 上维护
 
-打开 `index.html`，点击编辑按钮，修改后提交到 `main`。Actions 部署成功后，刷新网站即可看到更新。
+打开编辑行程链接，修改 `index.html` 后提交到 `main`。GitHub Actions 会自动发布到 GitHub Pages；部署成功后刷新网站即可看到更新。
 
 - `DAYS`：每日行程、地点、时间、交通和餐厅信息。
 - `HOTEL`：酒店名称和地图坐标。
