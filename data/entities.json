@@ -118,13 +118,13 @@
     "pay": {
       "card": 1
     },
-    "reserveTip": "建议提前预约：历史砂岩地窖环境典雅私密，周一晚市建议提前在官网订位，现场 Walk-in 视空位情况而定。",
+    "reserveTip": "建议提前预约：两位普通订位可到店单点，收到确认邮件后才算订位成功。",
     "xhsKeyword": "悉尼 The Cut Bar and Grill 牛排",
     "dianpingKeyword": "The Cut Bar & Grill Sydney",
-    "reserve": "https://www.sevenrooms.com/explore/thecuttherocks/reservations/create/search",
-    "detail": "营业时间：周一晚市 17:30 起营业。招牌推荐：干式熟成肋眼/西冷牛排（Prime Rib / Sirloin）、生蚝及特色配菜。用餐氛围复古奢华。",
+    "reserve": "https://www.sevenrooms.com/explore/thecuttherocks/reservations/create/search?date=2026-12-08&party_size=2&start_time=20%3A45",
+    "detail": "官网晚餐营业时间：周一至周四 17:45 起。普通订位与 A$155/人的 tasting menu 分开选择，以预约页面为准。",
     "gmap": "The+Cut+Bar+Grill+16+Argyle+St+The+Rocks+Sydney",
-    "queueTip": "订座提示：持预约确认码准时到店即可由接待领位；未预约现场等位通常需 15–30 分钟。"
+    "queueTip": "订位提示：预留从 ICC 散场、候车及到店的时间，按确认邮件准时入座。"
   },
   "khao-soi": {
     "name": "K H A O • S O I（泰北咖喱面备选）",
@@ -228,9 +228,9 @@
     "pay": {
       "card": 1
     },
-    "reserveTip": "车次核验提示：南海岸线 SCO 城际列车非高峰班距约 1 小时，前一晚务必在 Transport for NSW 核实 12.8 当日班次与站台。",
+    "reserveTip": "车次核验：前一晚在 Transport for NSW 按出行日期核对 SCO 班次与施工公告，当天以车站电子屏为准。",
     "reserve": "https://transportnsw.info/trip",
-    "detail": "查 Central 到 Kiama 时选 South Coast Line（SCO）。轻轨与列车全程刷同一张感应银行卡或手机 Apple Pay，自动触发成人单日封顶（约 A$19.30）。",
+    "detail": "查 Central 到 Kiama 时选 South Coast Line（SCO）。同一人全程使用同一张感应银行卡或同一个手机支付设备；交通预算按约 A$20/人预留，实际票价与封顶以官方公布为准。",
     "gmap": "Central+Station+Sydney",
     "queueTip": "轻轨候车提示：L1 轻轨高峰发车间隔 8–10 分钟，直接刷信用卡过闸，高峰上车稍拥挤但无现场排队。"
   },
@@ -262,18 +262,18 @@
     "lat": -34.66814,
     "lng": 150.8539,
     "type": "food",
-    "desc": "吃招牌牛肉汉堡与薯条、咖啡（周二营业 06:30–16:00）。攻略给的就餐时间是 11:20–12:00，可随步速和排队情况调整。",
+    "desc": "5/32 Collins St, Kiama。澳式汉堡、薯条与咖啡午餐，按返程与去 Gerringong 的班次安排用餐。",
     "budget": "人均 A$20–35",
     "pay": {
       "card": 1
     },
-    "queueTip": "排队与班次提示：11:30–12:30 是镇上客流高峰，建议 11:20 左右到店点餐，入座前务必确认好 13:00 去 Gerringong 的班次。",
+    "queueTip": "候位提示：点餐前核对下一段列车，给现做餐食留出时间。",
     "xhsKeyword": "Kiama The Hungry Monkey",
     "dianpingKeyword": "The Hungry Monkey Kiama",
     "reserve": "https://www.thehungrymonkey.com.au/",
     "detail": "两镇之间列车/公交班距可能接近一小时，午餐前就确认下一班。点餐现做约需 10–15 分钟。",
     "gmap": "The+Hungry+Monkey+32+Collins+St+Kiama",
-    "reserveTip": "建议错峰或官网预订：镇上热门澳式汉堡与早午餐，午餐时段客流集中，可官网提前订座。"
+    "reserveTip": "两位午餐先按现场候位安排，营业时间与预约方式以门店官网为准。"
   },
   "gerringong-station": {
     "name": "Gerringong Station",
@@ -290,9 +290,9 @@
     "lat": -34.74763,
     "lng": 150.83372,
     "type": "spot",
-    "desc": "从 Gerringong Station 步行至 Tasman Dr 观鲸台。若约 13:35 到，可看海、看海岸草坡、拍照休息至 15:50 左右，约 16:15 回站；若去程更久就等量提前折返，目标最迟 16:20 到站。",
+    "desc": "Tasman Dr 海岸观景台与草坡，从 Gerringong Station 步行单程约 25 分钟；适合看海、拍照与休息。",
     "budget": "免费",
-    "queueTip": "回程班次硬约束：南海岸返程车次间隔长，务必在 16:20 前回到 Gerringong 站台，以赶上 16:30 返回 Kiama 的班次。",
+    "queueTip": "返程提示：提前约 35 分钟离开海边，预留步行回站及候车时间；具体返程班次先核实。",
     "xhsKeyword": "Gerringong 观鲸台 草坡",
     "gmap": "Gerringong+Whale+Watching+Platform+Tasman+Dr",
     "reserveTip": "自然景观免预约：悬崖海湾观景台与草坡全天免费开放。"
@@ -302,20 +302,20 @@
     "lat": -33.8722,
     "lng": 151.2021,
     "type": "food",
-    "desc": "Cockle Bay Wharf 海景简餐与意面汉堡，距酒店步行约 10–15 分钟，适合周二晚间回城用餐。",
+    "desc": "Cockle Bay Wharf 海景简餐与意面汉堡，留作达令港附近晚餐备选。",
     "budget": "人均 A$30–55",
     "gmap": "Blackbird+Cafe+Cockle+Bay+Wharf+Sydney",
     "reserveTip": "海景阳台位建议提前订座：达令港 Cockle Bay 临水露台位傍晚日落与晚餐时段较热门，官网可直接预订露台景观席。",
-    "queueTip": "排队提示：周二晚间客流相对平稳，现场 Walk-in 偶尔需等候 10–15 分钟。"
+    "queueTip": "等位提示：现场入座以当时空位为准。"
   },
   "cockle-bay": {
-    "name": "Cockle Bay 水上圣诞树（达令港夜景备选）",
+    "name": "Darling Harbour · Cockle Bay · Pyrmont Bridge",
     "lat": -33.8728,
     "lng": 151.202,
     "type": "spot",
-    "desc": "达令港 15 米高水上漂浮圣诞树（11.20–12.26 限定），饭后散步过 Pyrmont Bridge 顺路打卡。",
+    "desc": "沿 Cockle Bay 海滨散步，经 Pyrmont Bridge 看达令港景色，夜间可看灯光。",
     "gmap": "Cockle+Bay+Wharf+Darling+Harbour+Sydney",
-    "queueTip": "夜景拍照提示：水上漂浮圣诞树与桥上人流平稳，无需门票与排队，皮尔蒙特桥上正对水上圣诞树机位最佳。",
+    "queueTip": "散步提示：桥上与海滨留意行人与自行车。",
     "reserveTip": "公共景观免预约：达令港 Cockle Bay 水面全天免费开放观景。"
   },
   "glory-days": {
@@ -323,7 +323,7 @@
     "lat": -33.8907,
     "lng": 151.277,
     "type": "food",
-    "desc": "Glory Days Bondi 吃海边 brunch（06:30–16:00，人均 A$18–32）。沿沙滩南端步行约 10–15 分钟，到 Bondi Icebergs Club 的公共步道看海水泳池。",
+    "desc": "Bondi Pavilion 海边 brunch，官网周一至周四营业 06:00–16:00。吃完沿沙滩南端前往 Icebergs 公共步道。",
     "budget": "brunch A$18–32 · 步道观景免费",
     "pay": {
       "card": 1
@@ -332,20 +332,20 @@
     "xhsKeyword": "悉尼 Glory Days Bondi",
     "dianpingKeyword": "Glory Days Bondi",
     "reserve": "https://glorydaysbondi.com.au/",
-    "detail": "Icebergs 泳池公共步道观景拍照免费；若买票下水游泳成人 A$10。",
+    "detail": "Icebergs 外围公共步道可看海水泳池；游泳票另购。",
     "gmap": "Glory+Days+Bondi+Pavilion+Sydney",
-    "reserveTip": "建议提前官网订座：面朝 Bondi 泳池海景极为抢手，露天阳台位建议提前在官网锁定；泳池观景台散客可直接购票进入。"
+    "reserveTip": "两位 brunch 先按现场候位安排，官网目前未确认到普通订位入口。"
   },
   "bronte-beach": {
     "name": "Bronte Beach · Bondi 海岸步道终点",
     "lat": -33.9029,
     "lng": 151.2685,
     "type": "spot",
-    "desc": "沿悬崖步道经 Tamarama 走到 Bronte Beach 收尾。午间坐公交（如 379 路）回 Bondi Junction，转 T4 到 Redfern，再步行进悉大校园。",
+    "desc": "Bondi 海岸步道经 Icebergs、Tamarama 到 Bronte 收尾，再乘公交回 Bondi Junction。",
     "budget": "步道免费 · 接驳 A$5–9/人",
-    "queueTip": "防晒与步道提示：悬崖海岸步道全段无遮阴，紫外线极强，务必戴太阳镜并补涂防晒；走到 Bronte 站牌等公交翻台极快。",
+    "queueTip": "步道提示：带水、帽子与防晒，按体力和天气调整步速。",
     "xhsKeyword": "Bondi to Bronte Coastal Walk",
-    "detail": "周二走过南海岸，今天默认到 Bronte 收尾；接驳预留 60–80 分钟。",
+    "detail": "海岸步道预留约 75 分钟；回 Bondi Junction 的公交、候车及步行合计预留约 45 分钟。",
     "gmap": "Bronte+Beach+NSW",
     "reserveTip": "步道免费免预约：世界级公共滨海步道，沿途随时进出。"
   },
@@ -373,7 +373,7 @@
     "type": "food",
     "desc": "35 Barangaroo Avenue, Barangaroo NSW 2000。三层标志性炭黑圆弧建筑顶层，海港日落余晖与夜景鸡尾酒会。",
     "budget": "MS 晚宴",
-    "reserveTip": "晚宴签到与温差提示：请按邀请函要求凭参会凭证入场签到；顶层露台晚间海风较凉，建议备薄外套防风。",
+    "reserveTip": "必须按邀请函签到：核对 MS 晚宴 RSVP 和两位的入场资格，晚间露台可带薄外套。",
     "xhsKeyword": "悉尼 Smoke Bar Barangaroo House",
     "dianpingKeyword": "Smoke Bar Barangaroo",
     "reserve": "https://www.barangaroohouse.com.au/",
@@ -382,11 +382,11 @@
     "queueTip": "入场与迎宾提示：18:00 开始入场签到，高峰时段电梯口及前台偶需等候 3–5 分钟核对嘉宾名单。"
   },
   "bondi-junction": {
-    "name": "Bondi Junction Station / Westfield",
+    "name": "Bondi Junction Station",
     "lat": -33.8917,
     "lng": 151.2482,
     "type": "transport",
-    "desc": "东区核心换乘枢纽，往返 Bondi 与悉大中转站。",
+    "desc": "Bondi 海滩与悉大之间的公交、T4 换乘枢纽，步行可达 Westfield 商场。",
     "gmap": "Bondi+Junction+Station+Sydney",
     "reserveTip": "无需预约：东区交通枢纽与大型商场，直接进入。",
     "queueTip": "早高峰提示：早晨 08:30–09:30 换乘公交通道人流集中，排队刷卡上车约 3–5 分钟。"
@@ -436,46 +436,46 @@
     "lat": -33.8746,
     "lng": 151.1919,
     "type": "food",
-    "desc": "1 Bridge Rd, Glebe。逛新馆市场、吃现挑生蚝刺身海鲜早午餐（如 Peter's / Nicholas 档口）。约 12:30 出发步行约 20–30 分钟到 ICC（留时间找展厅）。",
+    "desc": "1 Bridge Rd, Glebe。逛 Blackwattle Bay 新馆市场，吃生蚝、刺身与海鲜早午餐。",
     "budget": "人均 A$35–70",
     "pay": {
       "card": 1,
       "cash": 1,
       "alipay": 0.5
     },
-    "queueTip": "档口排队与就餐提示：新馆 11:30 后档口点餐及取号需排队 10–15 分钟，室外临水露天座位需防海鸥抢食；务必在 12:30 前出发走向 ICC。",
+    "queueTip": "就餐提示：热门档口可能排队，临水座位留意海鸥。",
     "xhsKeyword": "悉尼新鱼市场 Sydney Fish Market",
     "dianpingKeyword": "Sydney Fish Market",
     "gmap": "Sydney+Fish+Market+1+Bridge+Rd+Glebe",
-    "reserveTip": "建议错峰免预约：全新地标建筑正式运营，档口开放式自选现做；大型旅行团常于中午涌入，建议 10:30–11:00 抵达。"
+    "reserveTip": "无需预约：普通市场游览与档口用餐按现场情况选择。"
   },
   "icc-sydney": {
     "name": "ICC Sydney",
     "lat": -33.87486,
     "lng": 151.19951,
     "type": "spot",
-    "desc": "按实际排期入场展示交流。15:30 早场结束直接步行直达达令港 WILD LIFE 动物园（约 8–10 分钟，650 米）；若 17:30 晚场散场则动物园已闭园（16:00末次入场），直接跳过动物园前往 QVB 始祖鸟专卖店与唐人街晚餐。",
+    "desc": "Darling Harbour 的 NeurIPS 会场；活动入口、展厅与胸卡领取位置以大会通知为准。",
     "budget": "已注册参会",
-    "reserveTip": "必须持 NeurIPS 参会证：凭大会注册 Badge 进场；根据官方 Final Program 确认下午 Poster 场次（13:00–15:00 或 15:30–17:30）。",
+    "reserveTip": "必须持对应参会凭证：核对 Welcome Reception、Poster 及同行者的入场资格。",
     "gmap": "ICC+Sydney",
-    "queueTip": "安检与入场提示：会场安检口在下午场次开始前 15 分钟客流较多，凭胸卡过闸约需 3–5 分钟。"
+    "queueTip": "入场提示：提前预留找展厅、签到及 Poster 布置时间。"
   },
   "wild-life-zoo": {
     "name": "WILD LIFE 悉尼野生动物园",
     "lat": -33.86941,
     "lng": 151.2017,
     "type": "spot",
-    "desc": "1–5 Wheat Rd, Darling Harbour。达令港室内/半室内动物园，看考拉、袋鼠、鸭嘴兽、袋熊。15:30 Poster 结束直接步行直达赶在 16:00 末次入场前检票；若 17:30 晚场散场则直接跳过。",
-    "budget": "门票约 A$38–48/人（学生/早鸟约 A$24–36/人）",
+    "desc": "1–5 Wheat Rd, Darling Harbour。室内及半室内动物园，看考拉、袋鼠、鸭嘴兽与袋熊。",
+    "budget": "票价以官网所选日期、票种为准",
     "pay": {
       "card": 1
     },
-    "reserveTip": "建议提前在线购票：官网预订门票通常比现场便宜且省去排队；16:00 停止入园，17:00 闭园。",
-    "reserve": "https://www.wildlifesydney.com.au/plan-your-day/before-you-visit/opening-hours/",
+    "reserveTip": "建议提前在线购票：选择到访日期与入场时段；官网当前列示 10:00–17:00、16:00 末次入场，购票时核对当天安排。",
+    "reserve": "https://www.wildlifesydney.com.au/tickets-passes/",
     "gmap": "WILD+LIFE+Sydney+Zoo",
     "xhsKeyword": "悉尼 WILD LIFE 动物园 考拉",
     "dianpingKeyword": "WILD LIFE Sydney Zoo",
-    "queueTip": "入园时间硬约束：16:00 准时关闭检票通道！15:30 早场散场后务必直奔动物园，持电子门票直接扫码入闸。"
+    "queueTip": "入园提示：预留检票时间，凭电子门票入场。"
   },
   "arcteryx-qvb": {
     "name": "QVB 始祖鸟 Arc'teryx（Shop G-002 购物）",
@@ -496,22 +496,22 @@
     "reserveTip": "无需预约：直接进店选购试穿，结账开具含 ABN 与个人姓名的有效退税发票。"
   },
   "chinatown": {
-    "name": "唐人街晚餐（Dixon St / Liverpool St）",
+    "name": "唐人街 · Dixon Street / Haymarket",
     "lat": -33.87936,
     "lng": 151.20416,
     "type": "food",
-    "desc": "在唐人街牌楼及周边享用丰富晚餐。高分顺路备选：K H A O • S O I 泰北咖喱面、ParkBongSook 韩式料理、Tajima 烧肉或各色中餐小吃（人均 A$25–50）。",
-    "budget": "晚餐人均 A$25–50",
+    "desc": "逛 Dixon Street 牌楼与街巷，按胃口吃小食；附近可选泰北面、韩餐或中餐。",
+    "budget": "小食或简餐按需消费",
     "pay": {
       "card": 1,
       "cash": 1,
       "alipay": 0.5
     },
-    "queueTip": "排队提示：唐人街正餐高峰 19:30–20:30 客流较大，热门店铺如泰北面、韩餐若遇排队通常 10–20 分钟。",
+    "queueTip": "用餐提示：热门餐厅高峰可能需要现场等位。",
     "xhsKeyword": "悉尼 唐人街 美食 晚餐",
     "dianpingKeyword": "Chinatown Sydney",
     "gmap": "Dixon+Street+Chinatown+Sydney",
-    "reserveTip": "街区用餐免预约：多数档口与面馆随到随吃；热门餐厅若满座可现场登记翻台快速入座。"
+    "reserveTip": "无需预约：街区自由游览，餐饮档口现场点单。"
   },
   "opera-bar": {
     "name": "Opera Bar / Hurricane’s Grill Circular Quay（海滨餐饮备选）",
@@ -577,5 +577,40 @@
     "gmap": "Luna+Park+Sydney",
     "reserveTip": "入园观光免费，游乐设施建议提前网购票。",
     "queueTip": "设施排队提示：热门游乐设施工作日下午排队约 10–20 分钟。"
+  },
+  "darling-square": {
+    "name": "Darling Square · Tumbalong Park",
+    "lat": -33.8773,
+    "lng": 151.201,
+    "type": "spot",
+    "desc": "从唐人街经 Darling Square、Tumbalong Park 向北走回 Darling Harbour，沿途休息、看城市街景。",
+    "budget": "免费",
+    "gmap": "Tumbalong+Park+Darling+Harbour",
+    "reserveTip": "无需预约：公共街区与公园自由进入。"
+  },
+  "arcteryx-bondi-junction": {
+    "name": "Westfield Bondi Junction · Arc’teryx 始祖鸟",
+    "lat": -33.8917,
+    "lng": 151.2505,
+    "type": "spot",
+    "desc": "500 Oxford St，Westfield Level 4、Shop 4055。始祖鸟官网列示周三营业 09:30–18:00，购物后可在商场简单午餐。",
+    "budget": "购物按需消费 · 简餐另计",
+    "gmap": "Arcteryx+Westfield+Bondi+Junction+Shop+4055",
+    "reserve": "https://arcteryx.com.au/pages/bondi-junction-store",
+    "reserveTip": "无需预约：直接进店试穿；指定款式与尺码可提前致电 (02) 9369 9000 查询库存。",
+    "detail": "结账索取 tax invoice，并妥善保存退税商品与发票。购物袋随身带去悉大和晚宴。"
+  },
+  "lotus-barangaroo": {
+    "name": "Lotus Barangaroo · 海滨中餐",
+    "lat": -33.8648,
+    "lng": 151.2013,
+    "type": "food",
+    "desc": "Barangaroo 海滨现代中餐，供应饺子、炒菜与分享菜。官网晚餐时段为 17:30–21:30。",
+    "budget": "按菜单点餐",
+    "gmap": "Lotus+Barangaroo+Sydney",
+    "reserve": "https://www.sevenrooms.com/explore/lotusbarangaroo/reservations/create/search?date=2026-12-10&party_size=2&start_time=20%3A30",
+    "reserveTip": "建议提前预约：普通餐桌选 Standard Table；收到确认邮件后才算订位成功。",
+    "detail": "普通订位可到店点餐；需预订的活海鲜请提前向餐厅确认。",
+    "queueTip": "订位提示：从 Central 直接赴餐厅，列车晚点时及时联系门店。"
   }
 }
